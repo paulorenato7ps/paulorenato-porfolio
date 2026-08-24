@@ -1,5 +1,5 @@
 /* ===================================================
-   VARIAVEIS DE CORES E ESTILOS (TEMA CLARO E ESCURO)
+   VARIÁVEIS DE CORES E ESTILOS (TEMA CLARO E ESCURO)
    =================================================== */
 :root {
     --bg-primary: #f8f9fa;
@@ -10,7 +10,7 @@
     --accent-hover: #003d82;
     --border-color: #dee2e6;
     --card-bg: #ffffff;
-    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 /* Modo Escuro */
@@ -23,7 +23,7 @@ body.dark-mode {
     --accent-hover: #2b4764;
     --border-color: #333333;
     --card-bg: #242424;
-    --shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
 }
 
 /* Reset básico */
@@ -45,10 +45,15 @@ body {
     transition: background-color 0.3s, color 0.3s;
 }
 
+/* Container principal sempre centralizado */
 .container {
-    max-width: 1100px;
+    max-width: 1000px;
     margin: 0 auto;
     padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 /* ===================================================
@@ -64,7 +69,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    padding: 15px 40px;
     z-index: 1000;
     box-shadow: var(--shadow);
 }
@@ -79,7 +84,7 @@ body {
 .nav-menu ul {
     display: flex;
     list-style: none;
-    gap: 20px;
+    gap: 25px;
 }
 
 .nav-link {
@@ -97,7 +102,7 @@ body {
     background: transparent;
     border: 1px solid var(--border-color);
     color: var(--text-color);
-    padding: 6px 12px;
+    padding: 6px 14px;
     border-radius: 20px;
     cursor: pointer;
     font-size: 0.9rem;
@@ -119,11 +124,14 @@ body {
 }
 
 /* ===================================================
-   SEÇÕES E CARDS
+   SEÇÕES E ALINHAMENTO 
    =================================================== */
 .section {
-    padding: 100px 0 60px 0;
-    min-height: 80vh;
+    padding: 110px 0 70px 0;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .section-alt {
@@ -133,64 +141,91 @@ body {
 .section h1, .section h2 {
     margin-bottom: 20px;
     color: var(--accent-color);
+    font-size: 2rem;
+    text-align: center;
 }
 
+/* Caixa "Sobre Mim" */
 .about-content {
     background: var(--card-bg);
-    padding: 30px;
-    border-radius: 8px;
+    padding: 35px;
+    border-radius: 12px;
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow);
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+.about-text p {
+    margin-bottom: 15px;
 }
 
 .hobbies {
-    margin-top: 20px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.hobbies h3 {
+    margin-bottom: 12px;
+    color: var(--accent-color);
 }
 
 .hobbies ul {
     list-style: none;
-    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
 }
 
-.hobbies li {
-    margin-bottom: 8px;
-}
-
+/* Grid de Cards Simétricos */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    margin-top: 20px;
+    gap: 25px;
+    margin-top: 30px;
+    width: 100%;
 }
 
 .card {
     background-color: var(--card-bg);
-    padding: 20px;
-    border-radius: 8px;
+    padding: 25px;
+    border-radius: 12px;
     border: 1px solid var(--border-color);
     box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    height: 100%;
 }
 
 .card h3 {
     margin-bottom: 10px;
+    font-size: 1.2rem;
 }
 
 .institution {
     font-size: 0.9rem;
     color: var(--text-muted);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     font-weight: bold;
 }
 
 .btn-project {
     display: inline-block;
-    margin-top: 15px;
-    padding: 8px 16px;
+    margin-top: 20px;
+    padding: 10px 20px;
     background-color: var(--accent-color);
     color: #fff;
     text-decoration: none;
-    border-radius: 4px;
+    border-radius: 6px;
     font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.2s;
 }
 
 .btn-project:hover {
@@ -198,32 +233,41 @@ body {
 }
 
 /* ===================================================
-   FORMULÁRIO DE CONTATO
+   FORMULÁRIO DE CONTATO 
    =================================================== */
 .form-contact {
-    max-width: 600px;
-    margin: 20px 0;
+    width: 100%;
+    max-width: 550px;
+    margin: 25px auto 0 auto;
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+    text-align: left;
 }
 
 .form-group {
-    margin-bottom: 15px;
+    margin-bottom: 18px;
     display: flex;
     flex-direction: column;
 }
 
 .form-group label {
-    margin-bottom: 5px;
+    margin-bottom: 6px;
     font-weight: 600;
+    font-size: 0.95rem;
 }
 
 .form-group input,
 .form-group textarea {
-    padding: 10px;
+    padding: 12px;
     border: 1px solid var(--border-color);
-    border-radius: 4px;
-    background-color: var(--card-bg);
+    border-radius: 6px;
+    background-color: var(--bg-primary);
     color: var(--text-color);
     font-size: 1rem;
+    width: 100%;
 }
 
 .form-group input:focus,
@@ -239,12 +283,14 @@ body {
 }
 
 .btn-submit {
+    width: 100%;
     background-color: var(--accent-color);
     color: #fff;
     border: none;
     padding: 12px 24px;
     font-size: 1rem;
-    border-radius: 4px;
+    font-weight: 600;
+    border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.2s;
 }
@@ -271,8 +317,8 @@ body {
 
 .modal-content {
     background-color: var(--bg-secondary);
-    padding: 30px;
-    border-radius: 8px;
+    padding: 35px;
+    border-radius: 12px;
     max-width: 400px;
     width: 90%;
     text-align: center;
@@ -282,25 +328,25 @@ body {
 
 .close-modal {
     position: absolute;
-    top: 10px;
-    right: 15px;
-    font-size: 1.5rem;
+    top: 12px;
+    right: 18px;
+    font-size: 1.6rem;
     cursor: pointer;
 }
 
 .modal-content h3 {
     color: var(--accent-color);
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .modal-content p {
     margin-bottom: 20px;
 }
 
-/* RODAPÉ */
+/* RODAPÉ CENTRALIZADO */
 .footer {
     text-align: center;
-    padding: 20px;
+    padding: 25px;
     background-color: var(--bg-secondary);
     border-top: 1px solid var(--border-color);
     font-size: 0.9rem;
@@ -309,6 +355,10 @@ body {
 
 /* RESPONSIVIDADE (MOBILE) */
 @media (max-width: 768px) {
+    .header {
+        padding: 15px 20px;
+    }
+
     .menu-mobile-btn {
         display: block;
     }
@@ -322,6 +372,7 @@ body {
         background-color: var(--bg-secondary);
         border-bottom: 1px solid var(--border-color);
         padding: 20px;
+        box-shadow: var(--shadow);
     }
 
     .nav-menu.active {
