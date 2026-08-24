@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Paulo Renato Pereira Soares</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Menu de Navegação Fixo -->
+    <header class="header">
+        <div class="logo">
+            <a href="#sobre">Paulo Renato</a>
+        </div>
+        
+        <!-- Botão para alternar tema (Claro/Escuro) -->
+        <button id="theme-toggle" class="btn-theme" aria-label="Alternar Tema">🌙 Escuro</button>
+
+        <!-- Botão Hambúrguer para Mobile -->
+        <button class="menu-mobile-btn" id="menu-btn" aria-label="Abrir Menu">☰</button>
+
+        <!-- Menu de Navegação por Âncoras -->
+        <nav class="nav-menu" id="nav-menu">
+            <ul>
+                <li><a href="#sobre" class="nav-link">Sobre Mim</a></li>
+                <li><a href="#formacao" class="nav-link">Formação</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SEÇÃO 1: SOBRE MIM -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h1>Sobre Mim</h1>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Olá! Meu nome é <strong>Paulo Renato Pereira Soares</strong>. Sou estudante do 5º período de Sistemas de Informação e entusiasta no desenvolvimento de software e soluções digitais.</p>
+                        <p>Tenho interesse em programação web, engenharia de software, redes de computadores e design visual. Busco sempre aplicar boas práticas de desenvolvimento e criar interfaces funcionais.</p>
+                        <div class="hobbies">
+                            <h3>Hobbies & Interesses:</h3>
+                            <ul>
+                                <li>🎸 Música (Rock Clássico e Trilhas Sonoras)</li>
+                                <li>⚽ Futebol</li>
+                                <li>💻 Programação e Projetos Pessoais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: FORMAÇÃO -->
+        <section id="formacao" class="section section-alt">
+            <div class="container">
+                <h2>Formação Acadêmica & Cursos</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Bacharelado em Sistemas de Informação</h3>
+                        <p class="institution">UNINTER — Em andamento (5º Período)</p>
+                        <p>Foco em desenvolvimento de software, banco de dados, redes e arquitetura de sistemas.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Fundamentos de Programação Web</h3>
+                        <p class="institution">HTML5, CSS3 e JavaScript Moderno</p>
+                        <p>Construção de aplicações web responsivas, estruturação semântica e manipulação do DOM sem uso de frameworks.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Redes & Lógica de Programação</h3>
+                        <p class="institution">Estudos Autônomos & Prática</p>
+                        <p>Domínio em orientação a objetos (Python), conceitos de redes (TCP/IP, ARP, sub-redes) e algoritmos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: PORTFÓLIO -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2>Portfólio de Projetos</h2>
+                <div class="cards-grid">
+                    <div class="card project-card">
+                        <h3>Sistema de Gerenciamento Web</h3>
+                        <p>Aplicação web interativa focada em usabilidade e design responsivo, desenvolvida para testes de interface.</p>
+                        <a href="https://github.com/paulorenato" target="_blank" rel="noopener" class="btn-project">Ver Repositório</a>
+                    </div>
+                    <div class="card project-card">
+                        <h3>Automação e Scripts em Python</h3>
+                        <p>Conjunto de scripts focados em estruturas de dados, manipulação de arquivos e conceitos de POO.</p>
+                        <a href="https://github.com/paulorenato" target="_blank" rel="noopener" class="btn-project">Ver Repositório</a>
+                    </div>
+                    <div class="card project-card">
+                        <h3>Identidade e Design Web</h3>
+                        <p>Criação de elementos visuais funcionais (favicons, banners e temas institucionais) aplicados à web.</p>
+                        <a href="https://github.com/paulorenato" target="_blank" rel="noopener" class="btn-project">Ver Repositório</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: CONTATO -->
+        <section id="contato" class="section section-alt">
+            <div class="container">
+                <h2>Entre em Contato</h2>
+                <p>Preencha o formulário abaixo para enviar uma mensagem diretamente.</p>
+
+                <form id="contact-form" class="form-contact" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                        <span class="error-msg" id="error-nome"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@dominio.com" required>
+                        <span class="error-msg" id="error-email"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                        <span class="error-msg" id="error-mensagem"></span>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 — Paulo Renato Pereira Soares. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Caixa Modal para confirmação de envio do formulário -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h3>Mensagem Enviada!</h3>
+            <p>Obrigado pelo contato. Sua mensagem foi simulada e validada com sucesso!</p>
+            <button id="modal-ok-btn" class="btn-submit">OK</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
